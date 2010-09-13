@@ -1,3 +1,3 @@
 Welcome to the django-extensions wiki!
 
-Django-extensions is now using github's issue tracker.
+Django-extensions is now using github's issue tracker. Old issue tracker is in "google-code":http://code.google.com/p/django-command-extensions/issues/list
