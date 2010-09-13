@@ -30,7 +30,7 @@
 
   * *runprofileserver* - starts `runserver` with hotshot/profiling tools enabled.  I haven't had a chance to check this one out, but it looks really cool.
 
-  * *runscript* - Runs a script in django context.
+  * *runscript* - Runs a script in django context. Note that all scripts must reside inside a scripts package; if you don't do this the runscript command will not be able to find your script. Create a scripts directory on your project root directory, put a __init__.py file inside it, and then add your scripts to the directory.
 
   * *runserver_plus* - The standard runserver stuff but with the Werkzeug debugger baked in.  Requires "Werkzeug":http://werkzeug.pocoo.org/.  This one kicks ass.
 
