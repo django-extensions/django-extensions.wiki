@@ -1,4 +1,4 @@
-This page is obsolete, please have look to "rst official doc":http://packages.python.org/django-extensions/ for a more up to date documentation. For a real exhaustive documentation, refer to manage.py --help or the "commands folder":https://github.com/django-extensions/django-extensions/tree/master/django_extensions/management/commands
+This page is obsolete, please have look to "rst official doc":http://django-extensions.readthedocs.io/en/latest/ for a more up to date documentation. For a real exhaustive documentation, refer to manage.py --help or the "commands folder":https://github.com/django-extensions/django-extensions/tree/master/django_extensions/management/commands
 
   * *create_app* - creates an application directory structure for the specified app name.  This command allows you to specify the --template option where you can indicate a template directory structure to use as your default.
 
